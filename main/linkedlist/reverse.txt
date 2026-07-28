@@ -1,1 +1,2 @@
 1.revrese the linked list
+Note: Can also be done recursively.
